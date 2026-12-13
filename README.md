@@ -1,3 +1,5 @@
+🇮🇹 **Italiano** | 🇬🇧 [English](README.en.md)
+
 # Log Hardware & Reverse Engineering — Telecomando 2.4GHz + ESP32-C3 SuperMini
 
 ## 1. Setup Ambiente di Sviluppo (VS Code & PlatformIO)
